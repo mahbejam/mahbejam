@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="165" viewBox="0 0 495 165" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub statistics</title>
+  <desc id="desc">A summary card for Mahbube Bejam's software engineering profile.</desc>
+  <rect width="495" height="165" rx="10" fill="#ffffff" stroke="#d9e2ec"/>
+  <rect width="6" height="165" rx="3" fill="#0f4c81"/>
+  <text x="28" y="34" fill="#0f4c81" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">GitHub Statistics</text>
+  <text x="28" y="61" fill="#455a64" font-family="Segoe UI, Arial, sans-serif" font-size="13">Mahbube Bejam</text>
+  <line x1="28" y1="78" x2="467" y2="78" stroke="#e7eef4"/>
+  <text x="28" y="106" fill="#0f4c81" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">9</text>
+  <text x="28" y="128" fill="#607d8b" font-family="Segoe UI, Arial, sans-serif" font-size="12">featured applications</text>
+  <text x="181" y="106" fill="#0ea5a4" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Full-stack</text>
+  <text x="181" y="128" fill="#607d8b" font-family="Segoe UI, Arial, sans-serif" font-size="12">software engineering</text>
+  <text x="371" y="106" fill="#f97316" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">AI</text>
+  <text x="371" y="128" fill="#607d8b" font-family="Segoe UI, Arial, sans-serif" font-size="12">applied products</text>
+</svg>

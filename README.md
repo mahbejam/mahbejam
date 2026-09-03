@@ -184,12 +184,12 @@ Ship practical software with thoughtful interfaces, reliable testing, and room t
 ## GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mahbejam&show_icons=true&hide_border=true&title_color=0F4C81&icon_color=0EA5A4&text_color=455A64&bg_color=ffffff" alt="Mahbube Bejam's GitHub statistics" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahbejam&layout=compact&hide_border=true&title_color=0F4C81&text_color=455A64&bg_color=ffffff" alt="Mahbube Bejam's top languages" height="165" />
+  <img src="assets/github-stats.svg" alt="Mahbube Bejam's GitHub statistics" height="165" />
+  <img src="assets/top-languages.svg" alt="Mahbube Bejam's top languages" height="165" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mahbejam&theme=github-compact&hide_border=true&area=true" alt="Mahbube Bejam's contribution activity" />
+  <img src="assets/contribution-activity.svg" alt="Mahbube Bejam's contribution activity" />
 </p>
 
 ---

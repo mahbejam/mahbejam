@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="165" viewBox="0 0 495 165" role="img" aria-labelledby="title desc">
+  <title id="title">Technology focus</title>
+  <desc id="desc">Technology areas represented in Mahbube Bejam's portfolio.</desc>
+  <rect width="495" height="165" rx="10" fill="#ffffff" stroke="#d9e2ec"/>
+  <rect width="6" height="165" rx="3" fill="#0ea5a4"/>
+  <text x="28" y="34" fill="#0f4c81" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Technology Focus</text>
+  <text x="28" y="61" fill="#455a64" font-family="Segoe UI, Arial, sans-serif" font-size="13">Languages and platforms across the portfolio</text>
+  <rect x="28" y="82" width="410" height="12" rx="6" fill="#e7eef4"/>
+  <rect x="28" y="82" width="148" height="12" rx="6" fill="#512bd4"/>
+  <rect x="176" y="82" width="107" height="12" fill="#3178c6"/>
+  <rect x="283" y="82" width="82" height="12" fill="#dd0031"/>
+  <rect x="365" y="82" width="73" height="12" rx="6" fill="#00add8"/>
+  <circle cx="34" cy="119" r="5" fill="#512bd4"/><text x="46" y="123" fill="#455a64" font-family="Segoe UI, Arial, sans-serif" font-size="12">C# / .NET</text>
+  <circle cx="145" cy="119" r="5" fill="#3178c6"/><text x="157" y="123" fill="#455a64" font-family="Segoe UI, Arial, sans-serif" font-size="12">TypeScript</text>
+  <circle cx="266" cy="119" r="5" fill="#dd0031"/><text x="278" y="123" fill="#455a64" font-family="Segoe UI, Arial, sans-serif" font-size="12">Angular</text>
+  <circle cx="360" cy="119" r="5" fill="#00add8"/><text x="372" y="123" fill="#455a64" font-family="Segoe UI, Arial, sans-serif" font-size="12">Go</text>
+</svg>
