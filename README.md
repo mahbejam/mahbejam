@@ -1,7 +1,11 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=gradient&customColorList=12,20,24&text=Mahbube%20Bejam&fontColor=ffffff&fontSize=54&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Development%20%7C%20AI%20Applications&descAlignY=59&animation=fadeIn" alt="Mahbube Bejam - Software Engineer" />
 </p>
+<img src="./22836C0F-CC48-41E7-9A66-EF97627EA46A.png" alt="Christmas greeting" width="600" />
 
+🎄 Merry Christmas!
+
+May your holidays be full of joy, your ideas keep growing, and the new year bring exciting projects and meaningful connections. Wishing everyone a wonderful holiday season! ✨
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=23&duration=3500&pause=1200&color=0F4C81&center=true&vCenter=true&width=760&lines=Software+Engineer;Full-Stack+Developer;AI+Applications+Builder;Practical+Interactive+Products" alt="Software Engineer | Full-Stack Developer | AI Applications Builder" />
 </p>
